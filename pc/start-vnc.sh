@@ -18,6 +18,7 @@ google-chrome \
   --disable-features=DnsOverHttps \
   --dns-prefetch-disable \
   --no-first-run \
+  --no-proxy-server \
   --disable-gpu &
 
 exec startxfce4
