@@ -12,8 +12,10 @@ topology:
       startup-config: configs/vyos_pe11.cfg
     pe12: 
       startup-config: configs/vyos_pe12.cfg
-    p: 
-      startup-config: configs/vyos_p.cfg
+    p1: 
+      startup-config: configs/vyos_p1.cfg
+    p2: 
+      startup-config: configs/vyos_p2.cfg
     pe2: 
       startup-config: configs/vyos_pe2.cfg
     pc:
@@ -70,8 +72,11 @@ topology:
     - endpoints: ["home:eth2", "br1:p1"]
     - endpoints: ["pe11:eth2", "br1:p2"]
     - endpoints: ["pe12:eth2", "br1:p3"]
-    - endpoints: ["pe11:eth1", "p:eth1"]
-    - endpoints: ["pe12:eth1", "p:eth3"]
-    - endpoints: ["p:eth2", "pe2:eth1"]
+    - endpoints: ["pe11:eth1", "p1:eth1"]
+    - endpoints: ["pe12:eth1", "p2:eth1"]
+    - endpoints: ["pe11:eth3", "pe12:eth3"]
+    - endpoints: ["p1:eth2", "pe2:eth1"]
+    - endpoints: ["p2:eth2", "pe2:eth4"]
+    - endpoints: ["p1:eth3", "p2:eth3"]
     - endpoints: ["pe2:eth2", "www:eth1"]
     - endpoints: ["pe2:eth3", "dns:eth1"]
